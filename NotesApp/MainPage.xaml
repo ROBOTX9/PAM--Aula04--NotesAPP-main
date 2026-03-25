@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NotesApp.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+          Padding="30,0"
+              Spacing="25">
+            <Image
+          Source="dotnet_bot.png"
+          HeightRequest="185"
+          Aspect="AspectFit"
+          SemanticProperties.Description="dot net bot in a submarine number ten" />
+
+            <Button
+               x:Name="GravarButton"
+               Text="Gravar" 
+               SemanticProperties.Hint="Grava Um arquivo"
+               Clicked="GravarButton_Clicked"
+               HorizontalOptions="Fill" />
+
+            <Button
+               x:Name="LimparButton"
+               Text="Limpar" 
+               SemanticProperties.Hint="Limpa a área do texto"
+               Clicked="LimparButton_Clicked"
+               HorizontalOptions="Fill" />
+
+            <Button
+              x:Name="LerButton"
+              Text="Ler último arquivo" 
+              SemanticProperties.Hint="Lê o último arquivo"
+              Clicked="LerButton_Clicked"
+              HorizontalOptions="Fill" />
+
+            <Button
+              x:Name="DeletarButton"
+              Text="Deleta arquivo" 
+              SemanticProperties.Hint="Deleta o arquivo"
+              Clicked="DeletarButton_Clicked"
+              HorizontalOptions="Fill" />
+
+
+            <Editor x:Name="ArquivoEditor"
+               Placeholder="Digite o conteúdo do arquivo aqui"
+               HeightRequest="4000"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
